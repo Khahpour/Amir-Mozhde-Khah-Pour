@@ -1,4 +1,4 @@
-# Astroshot apps
+# Amir Mozhde Khah Pour
 
 Downloads and automatic updates for Astroshot desktop apps.
 
