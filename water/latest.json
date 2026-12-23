@@ -7,12 +7,12 @@
                   "First public version"
               ],
     "patch":  {
-                  "url":  "https://github.com/Khahpour/astroshot-releases/releases/download/water-v1.0.1/water-1.0.1.zip",
+                  "url":  "https://github.com/Khahpour/Amir-Mozhde-Khah-Pour/releases/download/water-v1.0.1/water-1.0.1.zip",
                   "size":  1567688,
                   "sha256":  "504b5fc2844e00e6f8f58e7686ac8cc42c1584eeb9302a24e66bc11c77991da7"
               },
     "installer":  {
-                      "url":  "https://github.com/Khahpour/astroshot-releases/releases/download/water-v1.0.1/Water-Setup-1.0.1.exe",
+                      "url":  "https://github.com/Khahpour/Amir-Mozhde-Khah-Pour/releases/download/water-v1.0.1/Water-Setup-1.0.1.exe",
                       "size":  30145987,
                       "sha256":  "65976f808b7f289aadd339afeb6c809a3e9878523b78c2208f55bf53785e8d60"
                   }
