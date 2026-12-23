@@ -1,8 +1,8 @@
-# Amir Mozhde Khah Pour
+# WATER Player
 
 Downloads and automatic updates for Astroshot desktop apps.
 
-## Water
+## Water Player
 
 A video and music player for Windows 10 and 11.
 
@@ -11,3 +11,5 @@ A video and music player for Windows 10 and 11.
 After the first install, Water finds new versions on its own. Click the red Update button when it appears.
 
 Water plays with the VLC engine (libVLC, LGPL). See licenses.txt in the app folder for all licenses.
+
+V2 is coming
